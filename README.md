@@ -3,6 +3,9 @@
 - **[Live IDS console](https://shakthihs07-shs.github.io/ids-demo/live/)**: network flows scored in real time, in your browser, by a hybrid
   detector (Gradient Boosting for known attacks, Isolation Forest for attack types it never saw), with an
   analyst review queue.
+- **[Live SOC console](https://shakthihs07-shs.github.io/ids-demo/soc/)**: the honeypot's attacks triaged like a security operations centre:
+  Sigma detection rules every minute, incidents correlated per source network, rated and mapped to
+  MITRE ATT&CK, with a recommended response for each.
 - **[Live attack tracker](https://shakthihs07-shs.github.io/ids-demo/tracker/)**: real attacks on an internet-facing honeypot
   (OpenCanary on Oracle Cloud) as they happen: login attempts, scans and exploit payloads, mapped to
   MITRE ATT&CK, with IP addresses truncated and passwords never stored.
